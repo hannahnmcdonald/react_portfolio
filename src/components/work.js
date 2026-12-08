@@ -23,7 +23,7 @@ const Work = () => {
                 </div>
                 <div className="col-sm desc">
                   <h4><b>Pluralsight - Software Engineer II</b></h4>
-                  <p className="desc">Remote | August 2022 - Present | Full-time</p>
+                  <p className="desc">Remote | August 2022 - November 2026 | Full-time</p>
                   <ul className="list">
                     <li>Built learner-facing assessment products in React, TypeScript, Node.js, Postgres, Docker, and Kafka, including criterion-referenced assessments taken by over 1.2 million learners.</li>
                     <li>Shipped a new assessment and analytics experience for a 70k-user enterprise rollout; load tested with k6 under hundreds of concurrent users and resolved Postgres read/write contention before launch.</li>
